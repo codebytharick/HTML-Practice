@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Thank you for taking the time to help us improve the platform</p>
+    <form id="survey-form">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <br />
+
+            <label for="name" id="name-label">Name:</label>
+        <input type="text" id="name" placeholder="Tharick" required />
+        <br />
+        <br />
+
+        <label for="email" id="email-label">Email:</label>
+        <input type="email" id="email" placeholder="abc@example.com" required />
+        <br />
+        <br />
+
+        <label for="number" id="number-label">Age(Optional)</label>
+        <input type="number" id="number" placeholder="25" min="5" max="100"  />
+
+        </fieldset>
+        <br />
+
+        <fieldset>
+            <legend>Survey Questions</legend>
+
+            <label for="dropdown" id="dropdown-label">Which option best describes your current role?</label>
+            <br />
+        <select id="dropdown" name="role">
+            <option value="Student">Student</option>
+            <option selected value="Full-Time">Full Time</option>
+            <option value="Part-Time">Part Time</option>
+        </select>
+
+        <p>would you recommend this to your friend</p>
+
+        <input type="radio" name="recommend" value="yes" />
+        <label for="yes">Yes</label>
+        <input type="radio" name="recommend" value="no" />
+        <label for="no">No</label>
+
+        <p>What is your favorite feature of the platform?</p>
+        <input type="checkbox" name="feature" value="instagram" />
+        <label for="instagram">Instagram</label>
+        <input type="checkbox" name="feature" value="facebook" />
+        <label for="facebook">Facebook</label>
+        <input type="checkbox" name="feature" value="x" />
+        <label for="x">X</label>
+
+        </fieldset>
+        
+
+        <p>Any comments or suggestions?</p>
+        <textarea name="comments" id="comments" cols="30" rows="5" placeholder="Enter your comment here..."></textarea>
+        <br />
+
+        <button type="submit" id="submit">Submit</button>
+    </form>
+</body>
+</html>

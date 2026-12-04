@@ -1,0 +1,71 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+div{
+    width:80%;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+label:not([for="full-time"]):not([for="part-time"]) {
+    display: block;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+input:not([type="radio"]),select,textarea, button{
+    width:96%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+input:not([type="radio"]):valid,select:valid,textarea:valid{
+    border-color: #4CAF50;
+}
+
+input:not([type="radio"]):invalid,select:invalid,textarea:invalid{
+    border-color: #f44336;
+}
+select, button{
+    width:100%;
+}
+
+button{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover{
+    background-color: #45a049;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    background-color: white;
+    vertical-align: bottom;
+}
+input[type="radio"]:checked::before {
+    content: ' ';
+    display: inline-block;
+    left: 1.5px;
+    top: 1.5px;
+    position: relative;
+    background-color: #4CAF50;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
